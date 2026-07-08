@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Menteco — Mentorship, structured</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #12213A;
+    --paper: #F7F4EE;
+    --bridge: #E08D4B;
+    --mentee: #7C9885;
+    --mentor: #4C6584;
+    --line: #D9D3C5;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Fraunces', serif;
+  }
+
+  a { color: inherit; }
+
+  .wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* HEADER */
+  header {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  header .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo {
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    font-size: 1.4rem;
+    letter-spacing: -0.02em;
+  }
+  .logo span { color: var(--bridge); }
+
+  /* HERO */
+  .hero {
+    padding: 90px 0 70px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 3.2rem;
+    font-weight: 600;
+    max-width: 780px;
+    margin: 0 auto 20px;
+    line-height: 1.1;
+  }
+  .hero p {
+    max-width: 560px;
+    margin: 0 auto;
+    color: #4a4a4a;
+    font-size: 1.1rem;
+  }
+
+  /* BRIDGE DIAGRAM - signature element */
+  .bridge {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: stretch;
+    gap: 0;
+    margin: 60px 0;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .track {
+    padding: 32px 28px;
+  }
+  .track.mentor { background: var(--mentor); color: #fff; }
+  .track.mentee { background: var(--mentee); color: #fff; }
+  .track h3 {
+    font-size: 1.3rem;
+    margin-bottom: 14px;
+  }
+  .track ul {
+    list-style: none;
+  }
+  .track li {
+    font-size: 0.92rem;
+    padding: 6px 0;
+    border-top: 1px solid rgba(255,255,255,0.25);
+  }
+  .track li:first-child { border-top: none; }
+  .track li b { display:block; font-weight:600; }
+  .track li span { opacity: 0.85; font-size: 0.85rem; }
+
+  .bridge-center {
+    background: var(--ink);
+    color: var(--paper);
+    width: 190px;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+  .bridge-center .tag {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bridge);
+    margin-bottom: 10px;
+  }
+  .bridge-center ul {
+    list-style: none;
+    font-size: 0.85rem;
+  }
+  .bridge-center li { padding: 4px 0; }
+
+  /* SECTIONS */
+  section {
+    padding: 60px 0;
+    border-top: 1px solid var(--line);
+  }
+  section h2 {
+    font-size: 1.9rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  section > .wrap > p.lead {
+    color: #4a4a4a;
+    max-width: 640px;
+    margin-bottom: 36px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 22px;
+  }
+  .card h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
+  .card p {
+    font-size: 0.9rem;
+    color: #555;
+  }
+
+  .accent-bar {
+    height: 3px;
+    width: 36px;
+    background: var(--bridge);
+    margin-bottom: 14px;
+  }
+
+  footer {
+    padding: 40px 0;
+    text-align: center;
+    color: #777;
+    font-size: 0.85rem;
+    border-top: 1px solid var(--line);
+  }
+
+  @media (max-width: 800px) {
+    .bridge { grid-template-columns: 1fr; }
+    .bridge-center { width: 100%; }
+    .hero h1 { font-size: 2.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Mente<span>co</span></div>
+  </div>
+</header>
+
+<div class="hero wrap">
+  <h1>One platform. Two sides of mentorship, working from the same page.</h1>
+  <p>Menteco connects separate mentor, mentee, and admin applications to a shared backend — so guidance, goals, and progress never live in silos.</p>
+</div>
+
+<div class="wrap">
+  <div class="bridge">
+    <div class="track mentor">
+      <h3>Mentor</h3>
+      <ul>
+        <li><b>Cohorts</b><span>Create multiple cohorts to guide mentees</span></li>
+        <li><b>Sessions</b><span>Schedule group and 1-1 sessions with mentees</span></li>
+        <li><b>Chat</b><span>Individual and group chat</span></li>
+        <li><b>Goals</b><span>Assign tasks to mentees and track their status</span></li>
+        <li><b>Applications</b><span>Guide mentees toward the right jobs and colleges, and track application status</span></li>
+      </ul>
+    </div>
+
+    <div class="bridge-center">
+      <div class="tag">Shared backend</div>
+      <ul>
+        <li>Calendar</li>
+        <li>Dashboard</li>
+        <li>Docs</li>
+        <li>AI guide</li>
+        <li>Notifications</li>
+      </ul>
+    </div>
+
+    <div class="track mentee">
+      <h3>Mentee</h3>
+      <ul>
+        <li><b>Cohorts</b><span>Join cohorts when mentors invite you, to get guidance</span></li>
+        <li><b>Sessions</b><span>Request 1-1 sessions with your mentor</span></li>
+        <li><b>Chat</b><span>Personalized 1-1 chat for direct advice</span></li>
+        <li><b>Goals</b><span>Mentors assign goals, or set your own, and track status</span></li>
+        <li><b>Applications</b><span>Fill out job and college applications — auto-captured via the Menteco browser extension</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="accent-bar"></div>
+    <h2>Core modules</h2>
+    <p class="lead">The backbone shared across mentor, mentee, and admin apps.</p>
+    <div class="grid">
+      <div class="card"><h4>Goal module</h4><p>Uses modules as grouping units and tasks as actionable items, with support for group and individual assignments and a Kanban workflow.</p></div>
+      <div class="card"><h4>Announcement module</h4><p>Mentors create announcements with attachments. Mentees view, download, comment, and react.</p></div>
+      <div class="card"><h4>Application tracking</h4><p>Track job and college applications end to end, from submission to outcome.</p></div>
+      <div class="card"><h4>Calendars</h4><p>Keep every upcoming session in view, for mentors and mentees alike.</p></div>
+      <div class="card"><h4>Sessions</h4><p>Group and 1-1 session scheduling, requests, and history.</p></div>
+      <div class="card"><h4>Storage</h4><p>Private space to store and organize files and documents.</p></div>
+      <div class="card"><h4>Notes & artifacts</h4><p>Capture takeaways and supporting materials from sessions and goals.</p></div>
+      <div class="card"><h4>Progress tracking</h4><p>Dedicated views for mentor progress and mentee progress across cohorts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="accent-bar"></div>
+    <h2>Common to everyone</h2>
+    <p class="lead">Tools that work the same way for mentors and mentees.</p>
+    <div class="grid">
+      <div class="card"><h4>Calendar</h4><p>Track all upcoming sessions in one place.</p></div>
+      <div class="card"><h4>Dashboard</h4><p>Complete analytics about the cohort's activity and progress.</p></div>
+      <div class="card"><h4>Docs</h4><p>Private storage to store files securely.</p></div>
+      <div class="card"><h4>AI</h4><p>An AI guide to help navigate the platform.</p></div>
+      <div class="card"><h4>Notifications</h4><p>Timely alerts as deadlines for sessions, goals, and applications approach.</p></div>
+      <div class="card"><h4>Browser extension</h4><p>Auto-capture job application details from any site and save them to Menteco for tracking.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Menteco — mentor, mentee, and admin apps, one shared backend.
+  </div>
+</footer>
+
+</body>
+</html>
